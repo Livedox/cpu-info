@@ -5,8 +5,8 @@ A lightweight Rust CLI tool to check CPU feature flags and **`x86-64-v3`** micro
 * **Windows:** Simply double-click and run the `.exe` file.
 * **Linux:** Make the binary executable (if needed) and run it in your terminal:
   ```bash
-  chmod +x ./your_program_name
-  ./your_program_name
+  chmod +x ./cpu-info
+  ./cpu-info
   ```
 
 ## Architecture & Bitness
